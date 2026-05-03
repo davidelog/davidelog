@@ -6,4 +6,3 @@
 ![Profile views](https://komarev.com/ghpvc/?username=davidelog&label=Profile%20views&color=7745bf&)
 ![GitHub followers](https://img.shields.io/github/followers/davidelog?style=flat&logo=github&label=Followers&color=7c60d1)
 ![GitHub stars](https://img.shields.io/github/stars/davidelog?style=flat&logo=github&label=Stars&color=fd7cff)
-   [`davideedev/violet-void-theme_subl`](https://github.com/davideedev/violet-void-theme_subl)
